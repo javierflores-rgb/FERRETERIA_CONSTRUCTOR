@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #babbbb;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: rgb(247, 101, 3);
+}
+
+.navbar a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+
+.hero {
+  background: linear-gradient(to right, #1c2a39, #3a4b5c);
+  color: white;
+  padding: 80px 40px;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.hero span {
+  color: rgb(8, 209, 216);
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: rrgb(247, 101, 3);
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.categorias {
+  padding: 20px 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+
+.destacados {
+  padding: 20px 40px;
+}
+
+.productos {
+  display: flex;
+  gap: 20px;
+}
+
+.producto {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 200px;
+}
+
+.producto img {
+  width: 100%;
+}
+
+
+.ubicacion {
+  background: #8e9194;
+  color: rgb(0, 0, 0);
+  padding: 40px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0f1f2e;
+  color: white;
+}
